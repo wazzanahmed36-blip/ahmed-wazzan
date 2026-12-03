@@ -1,0 +1,34 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+
+# Streamlit local credentials
+.streamlit/secrets.toml
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Replit local state
+.cache/
+.local/
+.pythonlibs/
+
+# Local uploads and generated outputs
+*.csv
+output/
+attached_assets/
+
